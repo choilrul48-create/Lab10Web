@@ -39,7 +39,7 @@ akses dashboard tanpa login, hapus artikel sebagai user (403), buka route tak di
 
 ### 1. Struktur direktori
 
-![Tampilan Halaman Web](foto/1s.jpg)
+![Tampilan Halaman Web](foto/1.jpg)
 
 ### 2. Form registrasi
 
