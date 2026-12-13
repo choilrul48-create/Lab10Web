@@ -29,7 +29,7 @@ Kolom `password_hash` dan `role` adalah tambahan dari Praktikum 10.
 | artikel/hapus | Admin |
 
 ## Akun uji
-`admin@example.com` (admin). Akun user dibuat lewat registrasi.
+`cm@gmail.com` (12345678). Akun user dibuat lewat registrasi.
 
 ## Langkah pengujian
 Registrasi, cek hash di phpMyAdmin, login salah dan benar, buka dashboard, logout,
@@ -39,47 +39,39 @@ akses dashboard tanpa login, hapus artikel sebagai user (403), buka route tak di
 
 ### 1. Struktur direktori
 
-![Struktur direktori](screenshots/01-struktur.png)
+![Tampilan Halaman Web](foto/1s.jpg)
 
 ### 2. Form registrasi
 
-![Form registrasi](screenshots/02-registrasi.png)
+![Tampilan Halaman Web](foto/2.jpg)
 
-### 3. Registrasi berhasil
+![Tampilan Halaman Web](foto/2a.jpg)
 
-![Registrasi berhasil](screenshots/03-registrasi-berhasil.png)
+### 3. Hash password
 
-### 4. Hash password di phpMyAdmin
+![Tampilan Halaman Web](foto/3.jpg)
 
-![Hash password di phpMyAdmin](screenshots/04-hash-password.png)
+![Tampilan Halaman Web](foto/3a.jpg)
 
-### 5. Login password salah
+### 4. login
 
-![Login password salah](screenshots/05-login-salah.png)
+![Tampilan Halaman Web](foto/4.jpg)
 
-### 6. Login
+![Tampilan Halaman Web](foto/4a.jpg)
 
-![Login](screenshots/06-login.png)
+### 5. Dashboard
 
-### 7. Dashboard
+![Tampilan Halaman Web](foto/5.jpg)
 
-![Dashboard](screenshots/07-dashboard.png)
+![Tampilan Halaman Web](foto/5a.jpg)
 
-### 8. Logout
+### 6. Logout
 
-![Logout](screenshots/08-logout.png)
+![Tampilan Halaman Web](foto/6.jpg)
 
-### 9. Akses dashboard tanpa login
+![Tampilan Halaman Web](foto/6a.jpg)
 
-![Akses dashboard tanpa login](screenshots/09-tanpa-login.png)
 
-### 10. Hak akses: user ditolak (403)
-
-![Hak akses: user ditolak (403)](screenshots/10-role-user.png)
-
-### 11. Hak akses: tampilan admin
-
-![Hak akses: tampilan admin](screenshots/11-role-admin.png)
 
 ## Kendala dan solusi
 1. "Headers already sent" saat redirect: output modul ditampung dengan `ob_start()`.
